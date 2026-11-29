@@ -6,9 +6,9 @@
 
 Transforming complex data into clear, credible and actionable evidence.
 
-[![Website](https://img.shields.io/badge/Website-neu--data.com-055F56?style=flat&logo=google-chrome&logoColor=white)](https://www.neu-data.com)
-[![Email](https://img.shields.io/badge/Email-contact%40neu--data.com-0B376C?style=flat&logo=maildotru&logoColor=white)](mailto:contact@neu-data.com)
-[![GitHub](https://img.shields.io/badge/GitHub-neu--data-04242F?style=flat&logo=github)](https://github.com/neu-data)
+[![Website](https://img.shields.io/badge/Website-wlb.com-055F56?style=flat&logo=google-chrome&logoColor=white)](https://www.elb.com)
+[![Email](https://img.shields.io/badge/Email-contact%40wlb.com-0B376C?style=flat&logo=maildotru&logoColor=white)](mailto:contact@wlb.com)
+[![GitHub](https://img.shields.io/badge/GitHub-wlb-04242F?style=flat&logo=github)](https://github.com/wlb)
 
 </div>
 
@@ -102,7 +102,7 @@ Our technical work includes R packages, R Shiny applications, reproducible repor
 
 We welcome collaborations involving statistical consulting, data-system development, research analytics, methodological development, scientific software and professional training.
 
-Visit **[www.neu-data.com](https://www.neu-data.com)** to learn more about our services and partnership opportunities.
+Visit **[www.wlb.com](https://www.wlb.com)** to learn more about our services and partnership opportunities.
 
 ---
 
