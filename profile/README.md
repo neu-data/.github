@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Neudata Consulting Ltd — Insight. Impact. Innovation." width="100%" />
+<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="WLB Consulting Ltd — Insight. Impact. Innovation." width="100%" />
 
 ### Data Science · Biostatistics · Research Analytics · Capacity Development
 
@@ -14,9 +14,9 @@ Transforming complex data into clear, credible and actionable evidence.
 
 ---
 
-## About Neudata
+## About WLB
 
-Neudata Consulting Ltd is a data science, biostatistics and analytics consultancy supporting organisations, researchers and decision-makers in converting complex information into practical insight.
+WLB Consulting Ltd is a data science, biostatistics and analytics consultancy supporting organisations, researchers and decision-makers in converting complex information into practical insight.
 
 We combine rigorous statistical methods, reproducible analytical workflows and clear communication to support research, programme implementation and evidence-informed decision-making.
 
@@ -110,6 +110,6 @@ Visit **[www.neu-data.com](https://www.neu-data.com)** to learn more about our s
 
 ### Insight. Impact. Innovation.
 
-**Neudata Consulting Ltd**
+**WLB Consulting Ltd**
 
 </div>
