@@ -6,8 +6,8 @@
 
 Transforming complex data into clear, credible and actionable evidence.
 
-[![Website](https://img.shields.io/badge/Website-chisqor.com-2E1A5E?style=flat&logo=google-chrome&logoColor=white)](https://chisqor.com)
-[![Email](https://img.shields.io/badge/Email-info%40chisqor.com-5A4A80?style=flat&logo=maildotru&logoColor=white)](mailto:info@chisqor.com)
+[![Website](https://img.shields.io/badge/Website-chisqor.com-055F56?style=flat&logo=google-chrome&logoColor=white)](https://chisqor.com)
+[![Email](https://img.shields.io/badge/Email-info%40chisqor.com-04242F?style=flat&logo=maildotru&logoColor=white)](mailto:info@chisqor.com)
 [![GitHub](https://img.shields.io/badge/GitHub-neu--data-181717?style=flat&logo=github)](https://github.com/neu-data)
 
 </div>

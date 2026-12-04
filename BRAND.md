@@ -4,11 +4,11 @@ Colours of the Chisqor Consulting logo.
 
 | Token | Hex | Use |
 |---|---|---|
-| **Chisqor Purple** | `#2E1A5E` | Primary colour: wordmark, headings, badges |
-| **Chisqor Lime** | `#B8D432` | Accent: highlights, dividers |
-| **Soft Purple** | `#5A4A80` | Secondary text, links, data series |
-| **Olive** | `#8FAA1E` | Lime that stays readable on white |
-| **Mist** | `#F1EEF6` | Light backgrounds, banner gradient |
+| **Chisqor Teal** | `#055F56` | Outer arc, curve, sub-line, badges |
+| **Deep Navy** | `#04242F` | Inner arc, chi stroke, wordmark, headings |
+| **Chisqor Blue** | `#0B376C` | The cut at the end of the tail, links |
+| **Light Teal** | `#5FA39B` | Accents on dark backgrounds, data series |
+| **Slate** | `#3D4A50` | Tagline, body text |
 | **White** | `#FFFFFF` | Page background |
 
 **Tagline:** *Insight. Impact. Innovation.*
@@ -31,9 +31,9 @@ Use the banner at the top of any repository README:
 ## Badges
 
 ```markdown
-![Chisqor](https://img.shields.io/badge/Chisqor-Consulting-2E1A5E?style=flat)
-![Status](https://img.shields.io/badge/status-active-5A4A80?style=flat)
-![Client](https://img.shields.io/badge/client-internal-8FAA1E?style=flat)
+![Chisqor](https://img.shields.io/badge/Chisqor-Consulting-055F56?style=flat)
+![Status](https://img.shields.io/badge/status-active-0B376C?style=flat)
+![Client](https://img.shields.io/badge/client-internal-04242F?style=flat)
 ```
 
 ## Figure palette
@@ -41,8 +41,8 @@ Use the banner at the top of any repository README:
 ### R (ggplot2)
 
 ```r
-chisqor_cols <- c(purple = "#2E1A5E", lime = "#8FAA1E", purple_soft = "#5A4A80",
-                  lime_light = "#B8D432", lavender = "#9C8FC0", grey = "#8A8F99")
+chisqor_cols <- c(teal = "#055F56", navy = "#04242F", blue = "#0B376C",
+                  teal_light = "#5FA39B", blue_light = "#6C8DB8", grey = "#8A99A3")
 
 scale_colour_chisqor <- function(...) ggplot2::scale_colour_manual(values = unname(chisqor_cols), ...)
 scale_fill_chisqor   <- function(...) ggplot2::scale_fill_manual(values = unname(chisqor_cols), ...)
@@ -51,7 +51,7 @@ scale_fill_chisqor   <- function(...) ggplot2::scale_fill_manual(values = unname
 ### Python (matplotlib)
 
 ```python
-CHISQOR_COLS = ["#2E1A5E", "#8FAA1E", "#5A4A80", "#B8D432", "#9C8FC0", "#8A8F99"]
+CHISQOR_COLS = ["#055F56", "#04242F", "#0B376C", "#5FA39B", "#6C8DB8", "#8A99A3"]
 
 import matplotlib as mpl
 mpl.rcParams["axes.prop_cycle"] = mpl.cycler(color=CHISQOR_COLS)
