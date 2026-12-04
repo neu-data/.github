@@ -1,4 +1,4 @@
-<!-- Neudata Consulting Ltd · Insight. Impact. Innovation. -->
+<!-- Chisqor Consulting Ltd · Insight. Impact. Innovation. -->
 
 ## Summary
 

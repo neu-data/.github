@@ -1,0 +1,6 @@
+{
+  "name": "Chisqor Python CI",
+  "description": "Install dependencies, lint with ruff and test with pytest for Chisqor Python projects.",
+  "iconName": "chisqor",
+  "categories": ["Python"]
+}

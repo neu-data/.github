@@ -1,4 +1,4 @@
-# Contributing to Neudata projects
+# Contributing to Chisqor projects
 
 Thank you for contributing! These guidelines apply to every repository in the [neu-data](https://github.com/neu-data) organisation unless a repository provides its own `CONTRIBUTING.md`.
 
@@ -39,7 +39,7 @@ Our work rests on **scientific rigour, reproducibility, clarity, collaboration a
 - Use relative paths (`here::here()` in R, `pathlib` in Python) — never absolute paths to personal machines.
 - Set random seeds for anything stochastic.
 - Generate figures and tables from code; do not edit outputs by hand.
-- Use the Neudata colour palette for figures (see [BRAND.md](BRAND.md)).
+- Use the Chisqor colour palette for figures (see [BRAND.md](BRAND.md)).
 
 ## Data handling
 
@@ -49,4 +49,4 @@ Our work rests on **scientific rigour, reproducibility, clarity, collaboration a
 
 ## Questions
 
-Email [contact@neu-data.com](mailto:contact@neu-data.com) or open a discussion in the relevant repository.
+Email [info@chisqor.com](mailto:info@chisqor.com) or open a discussion in the relevant repository.

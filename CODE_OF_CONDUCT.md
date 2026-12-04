@@ -2,7 +2,7 @@
 
 ## Our pledge
 
-We, as members, contributors, clients and partners of Neudata Consulting Ltd, pledge to make participation in our projects and community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
+We, as members, contributors, clients and partners of Chisqor Consulting Ltd, pledge to make participation in our projects and community a harassment-free experience for everyone, regardless of age, body size, visible or invisible disability, ethnicity, sex characteristics, gender identity and expression, level of experience, education, socio-economic status, nationality, personal appearance, race, religion, or sexual identity and orientation.
 
 We pledge to act and interact in ways that contribute to an open, welcoming, diverse, inclusive and healthy community.
 
@@ -27,15 +27,15 @@ Examples of unacceptable behaviour:
 
 ## Enforcement responsibilities
 
-Neudata maintainers are responsible for clarifying and enforcing these standards and will take appropriate and fair corrective action in response to any behaviour they deem inappropriate, threatening, offensive or harmful.
+Chisqor maintainers are responsible for clarifying and enforcing these standards and will take appropriate and fair corrective action in response to any behaviour they deem inappropriate, threatening, offensive or harmful.
 
 ## Scope
 
-This Code of Conduct applies within all Neudata spaces — repositories, issue trackers, discussions, training sessions and workshops — and when an individual is officially representing Neudata in public spaces.
+This Code of Conduct applies within all Chisqor spaces — repositories, issue trackers, discussions, training sessions and workshops — and when an individual is officially representing Chisqor in public spaces.
 
 ## Reporting
 
-Instances of abusive, harassing or otherwise unacceptable behaviour may be reported in confidence to **[contact@neu-data.com](mailto:contact@neu-data.com)**. All complaints will be reviewed and investigated promptly and fairly, and the privacy and security of the reporter will be respected.
+Instances of abusive, harassing or otherwise unacceptable behaviour may be reported in confidence to **[info@chisqor.com](mailto:info@chisqor.com)**. All complaints will be reviewed and investigated promptly and fairly, and the privacy and security of the reporter will be respected.
 
 ## Attribution
 

@@ -1,0 +1,6 @@
+{
+  "name": "Chisqor R check",
+  "description": "Restore renv, lint and run testthat tests for Chisqor R projects.",
+  "iconName": "chisqor",
+  "categories": ["R"]
+}
