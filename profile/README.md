@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="WLB Consulting Ltd — Insight. Impact. Innovation." width="100%" />
+<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Chisqor Consulting Ltd. Insight. Impact. Innovation." width="100%" />
 
 ### Data Science · Biostatistics · Research Analytics · Capacity Development
 
 Transforming complex data into clear, credible and actionable evidence.
 
-[![Website](https://img.shields.io/badge/Website-wlb.com-055F56?style=flat&logo=google-chrome&logoColor=white)](https://www.elb.com)
-[![Email](https://img.shields.io/badge/Email-contact%40wlb.com-0B376C?style=flat&logo=maildotru&logoColor=white)](mailto:contact@wlb.com)
-[![GitHub](https://img.shields.io/badge/GitHub-wlb-04242F?style=flat&logo=github)](https://github.com/wlb)
+[![Website](https://img.shields.io/badge/Website-chisqor.com-2E1A5E?style=flat&logo=google-chrome&logoColor=white)](https://chisqor.com)
+[![Email](https://img.shields.io/badge/Email-info%40chisqor.com-5A4A80?style=flat&logo=maildotru&logoColor=white)](mailto:info@chisqor.com)
+[![GitHub](https://img.shields.io/badge/GitHub-neu--data-181717?style=flat&logo=github)](https://github.com/neu-data)
 
 </div>
 
 ---
 
-## About WLB
+## About Chisqor
 
-WLB Consulting Ltd is a data science, biostatistics and analytics consultancy supporting organisations, researchers and decision-makers in converting complex information into practical insight.
+Chisqor Consulting Ltd is a data science, biostatistics and analytics consultancy supporting organisations, researchers and decision-makers in converting complex information into practical insight.
 
 We combine rigorous statistical methods, reproducible analytical workflows and clear communication to support research, programme implementation and evidence-informed decision-making.
 
@@ -102,7 +102,7 @@ Our technical work includes R packages, R Shiny applications, reproducible repor
 
 We welcome collaborations involving statistical consulting, data-system development, research analytics, methodological development, scientific software and professional training.
 
-Visit **[www.wlb.com](https://www.wlb.com)** to learn more about our services and partnership opportunities.
+Visit **[chisqor.com](https://chisqor.com)** to learn more about our services and partnership opportunities.
 
 ---
 
@@ -110,6 +110,6 @@ Visit **[www.wlb.com](https://www.wlb.com)** to learn more about our services an
 
 ### Insight. Impact. Innovation.
 
-**WLB Consulting Ltd**
+**Chisqor Consulting Ltd**
 
 </div>
