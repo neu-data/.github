@@ -1,6 +1,6 @@
 # Chisqor brand theme for GitHub
 
-Colours are sampled from the Chisqor Consulting logo. The logo itself is being redesigned and will be added to `assets/` when it is ready.
+Colours of the Chisqor Consulting logo.
 
 | Token | Hex | Use |
 |---|---|---|
@@ -18,12 +18,14 @@ Colours are sampled from the Chisqor Consulting logo. The logo itself is being r
 
 | File | Purpose |
 |---|---|
-| [`assets/banner.svg`](assets/banner.svg) | README header banner (1280 × 320) |
+| [`assets/chisqor-logo.png`](assets/chisqor-logo.png) | Full logo with wordmark and tagline |
+| [`assets/chisqor-mark.png`](assets/chisqor-mark.png) | Square mark (profile pictures, icons) |
+| [`assets/banner.svg`](assets/banner.svg) | Older text banner |
 
 Use the banner at the top of any repository README:
 
 ```markdown
-<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Chisqor Consulting Ltd" width="100%" />
+<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/chisqor-logo.png" alt="Chisqor Consulting Ltd" width="100%" />
 ```
 
 ## Badges
