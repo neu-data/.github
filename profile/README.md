@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg" alt="Chisqor Consulting Ltd. Insight. Impact. Innovation." width="100%" />
+<img src="https://raw.githubusercontent.com/neu-data/.github/main/assets/banner.svg?v=2" alt="Chisqor Consulting Ltd. Insight. Impact. Innovation." width="100%" />
 
 ### Data Science · Biostatistics · Research Analytics · Capacity Development
 
